@@ -1,0 +1,2 @@
+This is Chapter 3 of the Git guide.
+We will now explore branching and merging.
