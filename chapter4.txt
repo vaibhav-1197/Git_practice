@@ -1,0 +1,2 @@
+This is Chapter 4 of the Git guide.
+We are learning about the branching area and commits.
