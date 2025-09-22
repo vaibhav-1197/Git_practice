@@ -1,2 +1,2 @@
 This is Chapter 2 of the Git guide.
-We are learning about the staging area and commits.
+We are learning about the staging area and commits alien.
